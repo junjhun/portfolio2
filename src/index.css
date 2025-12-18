@@ -1,0 +1,12 @@
+@import "tailwindcss";
+html {
+    scroll-behavior: smooth;
+}
+
+section {
+    /* 1. Forces sections to be tall enough to scroll
+       2. Adds padding so the Navbar doesn't cover the title
+    */
+    min-height: 100vh;
+    padding-top: 80px;
+}
